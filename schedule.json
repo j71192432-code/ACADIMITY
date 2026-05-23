@@ -1,0 +1,230 @@
+{
+    "DEFAULT": {
+        "academic": {
+            "Sunday": [
+                {
+                    "title": "Coding Logic",
+                    "code": "CS102",
+                    "time": "08:00 - 10:00",
+                    "room": "Lab 1",
+                    "type": "Lecture"
+                },
+                {
+                    "title": "Circuit Design",
+                    "code": "CS101",
+                    "time": "10:00 - 12:00",
+                    "room": "Hall B",
+                    "type": "Lecture"
+                }
+            ],
+            "Monday": [
+                {
+                    "title": "Understanding Universe",
+                    "code": "PH101",
+                    "time": "08:00 - 10:00",
+                    "room": "Hall A",
+                    "type": "Lecture"
+                },
+                {
+                    "title": "Moral Frameworks",
+                    "code": "HU101",
+                    "time": "12:00 - 02:00",
+                    "room": "Room 203",
+                    "type": "Lecture"
+                }
+            ],
+            "Tuesday": [
+                {
+                    "title": "Mathematical Logic",
+                    "code": "MA102",
+                    "time": "10:00 - 12:00",
+                    "room": "Hall C",
+                    "type": "Lecture"
+                },
+                {
+                    "title": "Business Strategy",
+                    "code": "HU102",
+                    "time": "02:00 - 04:00",
+                    "room": "Room 105",
+                    "type": "Lecture"
+                }
+            ],
+            "Wednesday": [
+                {
+                    "title": "Coding Logic",
+                    "code": "CS102",
+                    "time": "08:00 - 10:00",
+                    "room": "Lab 2",
+                    "type": "Practice"
+                },
+                {
+                    "title": "Understanding Universe",
+                    "code": "PH101",
+                    "time": "12:00 - 02:00",
+                    "room": "Physics Lab",
+                    "type": "Practice"
+                }
+            ],
+            "Thursday": [
+                {
+                    "title": "Mathematical Logic",
+                    "code": "MA102",
+                    "time": "10:00 - 12:00",
+                    "room": "Hall C",
+                    "type": "Lecture"
+                }
+            ]
+        },
+        "exams": {},
+        "private": {}
+    },
+    "1779205440289": {
+        "academic": {
+            "card_1779205854167": {
+                "title": "Physics II",
+                "prof": "د. ﻣﯾرﻓت اﻟﻘط - د. ﺣﺎﻓظ ﺳﻠﯾم",
+                "loc": "Hall 1",
+                "time": "08-11",
+                "type": "type-lec",
+                "date": "2027-03-02"
+            },
+            "card_1779205861871": {
+                "time": "10-12",
+                "title": "مادة جديدة",
+                "prof": "دكتور/معيد",
+                "loc": "مدرج/معمل",
+                "type": "type-lec",
+                "date": "2026-05-01"
+            }
+        },
+        "exams": {
+            "card_1779223389154": {
+                "title": "Physics II",
+                "prof": "FAINAL",
+                "loc": "مبني الامتحانات",
+                "time": "2:30 - 4:30",
+                "type": "type-exam",
+                "date": "2026-06-02"
+            },
+            "card_1779223413066": {
+                "title": "Electronics",
+                "prof": "FAINAL",
+                "loc": "مبني الامتحانات",
+                "time": "2:30 - 4:30",
+                "type": "type-exam",
+                "date": "2026-06-06"
+            },
+            "card_1779223487570": {
+                "title": "Structured Programming",
+                "prof": "FAINAL",
+                "loc": "مبني الامتحانات",
+                "time": "2:30 - 4:30",
+                "type": "type-exam",
+                "date": "2026-06-09"
+            },
+            "card_1779223517466": {
+                "title": "Business Adminstration",
+                "prof": "FAINAL",
+                "loc": "مبني الامتحانات",
+                "time": "2:30 - 4:30",
+                "type": "type-exam",
+                "date": "2026-06-13"
+            },
+            "card_1779223548842": {
+                "title": "Professional Ethics and  Legal Aspects",
+                "prof": "FAINAL",
+                "loc": "مبني الامتحانات",
+                "time": "2:30 - 4:30",
+                "type": "type-exam",
+                "date": "2026-06-16"
+            },
+            "card_1779223605602": {
+                "title": "حقوق انسان + قضايا مجتمع",
+                "prof": "FAINAL",
+                "loc": "مبني الامتحانات",
+                "time": "2:30 - 4:30",
+                "type": "type-exam",
+                "date": "2026-06-21"
+            }
+        },
+        "private": {}
+    },
+    "1779288420528": {
+        "academic": {
+            "card_gen_1779385834949_1": {
+                "day": "sun",
+                "time": "08:00 - 10:00",
+                "title": "Coding Logic",
+                "prof": "Lab 1",
+                "loc": "Lab 1",
+                "type": "type-lec"
+            },
+            "card_gen_1779385834950_2": {
+                "day": "sun",
+                "time": "10:00 - 12:00",
+                "title": "Circuit Design",
+                "prof": "Hall B",
+                "loc": "Hall B",
+                "type": "type-lec"
+            },
+            "card_gen_1779385834950_3": {
+                "day": "mon",
+                "time": "08:00 - 10:00",
+                "title": "Understanding Universe",
+                "prof": "Hall A",
+                "loc": "Hall A",
+                "type": "type-lec"
+            },
+            "card_gen_1779385834950_4": {
+                "day": "mon",
+                "time": "12:00 - 02:00",
+                "title": "Moral Frameworks",
+                "prof": "Room 203",
+                "loc": "Room 203",
+                "type": "type-lec"
+            },
+            "card_gen_1779385834950_5": {
+                "day": "tue",
+                "time": "10:00 - 12:00",
+                "title": "Mathematical Logic",
+                "prof": "Hall C",
+                "loc": "Hall C",
+                "type": "type-lec"
+            },
+            "card_gen_1779385834950_6": {
+                "day": "tue",
+                "time": "02:00 - 04:00",
+                "title": "Business Strategy",
+                "prof": "Room 105",
+                "loc": "Room 105",
+                "type": "type-lec"
+            },
+            "card_gen_1779385834950_7": {
+                "time": "08:00 - 10:00",
+                "title": "Coding Logic",
+                "prof": "Lab 2",
+                "loc": "Lab 2",
+                "type": "type-sec",
+                "date": "2026-05-06"
+            },
+            "card_gen_1779385834950_8": {
+                "time": "12:00 - 02:00",
+                "title": "Understanding Universe",
+                "prof": "Physics Lab",
+                "loc": "Physics Lab",
+                "type": "type-sec",
+                "date": "2026-05-06"
+            },
+            "card_gen_1779385834950_9": {
+                "day": "thu",
+                "time": "10:00 - 12:00",
+                "title": "Mathematical Logic",
+                "prof": "Hall C",
+                "loc": "Hall C",
+                "type": "type-lec"
+            }
+        },
+        "exams": {},
+        "private": {}
+    }
+}

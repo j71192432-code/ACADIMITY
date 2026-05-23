@@ -1,0 +1,47 @@
+[
+    {
+        "id": 1779205440289,
+        "username": "OMAR",
+        "password": "ea24c95f1c712e4d06239b787d9c0143:608ec1d9d982b3075e51aeea0139ac0f221c98afe99428924b3a94a536f0160b587f829253a4383c8113721396af002e4864b157f7aa9348de15ba9bc625cafd",
+        "fullName": "omar mohamed saeed",
+        "seatNumber": "20251700536",
+        "level": "First Year",
+        "faculty": "Faculty of Computers and Information",
+        "role": "Student",
+        "avatar": "https://res.cloudinary.com/dhidwwbzb/image/upload/q_auto/f_auto/v1779216397/Slice_41_vcqlwc.png",
+        "isPremium": true
+    },
+    {
+        "id": 1779220760740,
+        "username": "AHMED",
+        "password": "22d47c594fec0bca25fa2d92e41d80dc:d6dabf506447f781837d3a6c5640b59ae1ceaba47f1342720961a5974e7eb6d5c16edf1dbcfc5f86f2ebc25cd4d6f7cef975812c8a3bab7368d1ea94c4847b8c",
+        "fullName": "admed mohamed",
+        "seatNumber": "11111",
+        "level": "First Year",
+        "faculty": "Faculty of Computers and Information",
+        "role": "Student",
+        "avatar": "https://res.cloudinary.com/dbe87dsd4/image/upload/v1779112592/Slice_12_fa2ev1.png"
+    },
+    {
+        "id": 1779288420528,
+        "username": "anas",
+        "password": "a4911c29c68442d431e01170746b7c17:780d091f98757ac1fb6b82cbff61f786b825fa6aaa7732f543c9d7c6430493f3036474ac89496ea0dedf2cfe174cecd398289e3d0f0622ec2eebfd51fa8bd59c",
+        "fullName": "anas",
+        "seatNumber": "20251700537",
+        "level": "First Year",
+        "faculty": "Faculty of Computers and Information",
+        "role": "Student",
+        "avatar": "https://res.cloudinary.com/dbe87dsd4/image/upload/v1779112593/Slice_14_tzqplt.png"
+    },
+    {
+        "id": 1779311141103,
+        "username": "محمد",
+        "password": "fcf17968fb7aa8fecb3c6fe1fa8d287d:18bd55814f90cec42c498bc8b18425ec3053aedefee99168990e35440a365cf97d3e7b173fdc1bfa7c87148239bd9d84a9cbcf9a46269a4611ad991a24899368",
+        "fullName": "محمد سعيد ابراهيم",
+        "seatNumber": "20251700538",
+        "level": "Second Year",
+        "faculty": "Faculty of Computers and Information",
+        "role": "Student",
+        "avatar": "https://res.cloudinary.com/dbe87dsd4/image/upload/v1779112589/Slice_5_xn6cyk.png"
+    }
+]

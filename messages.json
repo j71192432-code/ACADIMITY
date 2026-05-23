@@ -1,0 +1,34 @@
+[
+    {
+        "id": 1779205490626,
+        "senderId": 1779205440289,
+        "senderName": "OMAR",
+        "text": "11",
+        "type": "text",
+        "media": null,
+        "timestamp": "2026-05-19T15:44:50.626Z",
+        "reactions": {}
+    },
+    {
+        "id": 1779213147526,
+        "senderId": 1779205440289,
+        "senderName": "OMAR",
+        "text": "Voice Message",
+        "type": "audio",
+        "media": "data:audio/webm;base64,GkXfo59ChoEBQveBAULygQRC84EIQoKEd2VibUKHgQRChYECGFOAZwEAAAAAAAP6EU2bdLlNu4tTq4QVSalmU6yBbk27i1OrhBZUrmtTrIGTTbuLU6uEH0O2dVOsgddNu4xTq4QcU7trU6yCA+jsrgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAVSalmoCrXsYMPQkBEiYRFSn99TYCGQ2hyb21lV0GGQ2hyb21lFlSua7+uvdeBAXPFh3bZR3PnkLmDgQKGhkFfT1BVU2Oik09wdXNIZWFkAQEAAIC7AAAAAADhjbWERzuAAJ+BAWJkgSAfQ7Z1AQAAAAAAAwXngQCjjIEAAID7A//+//7//qOMgQA8gPsD//7//v/+o4yBAHeA+wP//v/+//6jjIEAtID7A//+//7//qOMgQDvgPsD//7//v/+o4yBASyA+wP//v/+//6jjIEBaID7A//+//7//qOMgQGkgPsD//7//v/+o4yBAeCA+wP//v/+//6jjIECHID7A//+//7//qOMgQJYgPsD//7//v/+o4yBApOA+wP//v/+//6jjIEC0ID7A//+//7//qOMgQMMgPsD//7//v/+o4yBA0iA+wP//v/+//6jjIEDg4D7A//+//7//qOMgQO/gPsD//7//v/+o4yBA/yA+wP//v/+//6jjIEEN4D7A//+//7//qOMgQR0gPsD//7//v/+o4yBBLCA+wP//v/+//6jjIEE7ID7A//+//7//qOMgQUngPsD//7//v/+o4yBBWOA+wP//v/+//6jjIEFoID7A//+//7//qOMgQXcgPsD//7//v/+o4yBBhiA+wP//v/+//6jjIEGVID7A//+//7//qOMgQaQgPsD//7//v/+o4yBBsyA+wP//v/+//6jjIEHCID7A//+//7//qOMgQdEgPsD//7//v/+o4yBB3+A+wP//v/+//6jjIEHvID7A//+//7//qOMgQf4gPsD//7//v/+o4yBCDSA+wP//v/+//6jjIEIb4D7A//+//7//qOMgQirgPsD//7//v/+o4yBCOiA+wP//v/+//6jjIEJJID7A//+//7//qOMgQlggPsD//7//v/+o4yBCZyA+wP//v/+//6jjIEJ2ID7A//+//7//qOMgQoTgPsD//7//v/+o4yBClCA+wP//v/+//6jjIEKjID7A//+//7//qOMgQrIgPsD//7//v/+o4yBCwSA+wP//v/+//6jjIELQID7A//+//7//qOMgQt8gPsD//7//v/+o4yBC7iA+wP//v/+//6jjIEL9ID7A//+//7//qOMgQwwgPsD//7//v/+o4yBDGyA+wP//v/+//6jjIEMp4D7A//+//7//hxTu2uNu4uzgQC3hveBAfGB1w==",
+        "timestamp": "2026-05-19T17:52:27.526Z",
+        "reactions": {}
+    },
+    {
+        "id": 1779221196955,
+        "senderId": 1779205440289,
+        "senderName": "OMAR",
+        "text": "ييي",
+        "type": "text",
+        "media": null,
+        "timestamp": "2026-05-19T20:06:36.955Z",
+        "reactions": {
+            "1779205440289": "😂"
+        }
+    }
+]

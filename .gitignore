@@ -1,0 +1,12 @@
+node_modules/
+.env
+*.log
+*.tmp
+.wwebjs_auth/
+CVS
+.svn
+.git
+.hg
+.DS_Store
+*.json.tmp
+*.json.*.tmp

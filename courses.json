@@ -1,0 +1,138 @@
+{
+    "oop": {
+        "title": "Structured Programming",
+        "code": "CS102",
+        "image": "https://res.cloudinary.com/dbe87dsd4/image/upload/v1779033355/6_lwssmy.png",
+        "description": "Learn the basics of programming using C++ and advanced concepts like classes and inheritance.",
+        "progress": 85,
+        "lectures": [
+            { "n": "Lecture 1 - 1D Arrays", "d": "completed", "url": "https://drive.google.com/file/d/1USteRd2R8dxU_jY2UXUYS6cHg1XZCIQ6/view", "video": true },
+            { "n": "Lecture 2 - Functions I", "d": "completed", "url": "https://drive.google.com/file/d/1Nr0xVdZQnCkXmRX2jvvPjJtYZaOccIq6/view", "video": true },
+            { "n": "Lecture 3 - Functions II", "d": "completed", "url": "https://drive.google.com/file/d/1lkCD7J_PTQLPYoaxzRWSd3i1LWked-J6/view", "video": true },
+            { "n": "Lecture 4 - Structures I", "d": "completed", "url": "https://drive.google.com/file/d/1766C04elKLyMjWujm3MdA8ulk4R6CeFV/view", "video": true },
+            { "n": "Lecture 5 - Structures II", "d": "completed", "url": "https://drive.google.com/file/d/1J1wrn1nxeRnBUkYJIgVwcwlssAJDeLrT/view", "video": true },
+            { "n": "Lecture 6 - Functions III", "d": "completed", "url": "https://drive.google.com/file/d/1f3B6IEEQUNRwvfGzViCyY2MaZxMivC4H/view", "video": true },
+            { "n": "Lecture 7 - Multidimensional Arrays", "d": "completed", "url": "https://drive.google.com/file/d/1F45Rlw8waRUJJsL4ufoPT1oSHOwZ_BUP/view", "video": true },
+            { "n": "Lecture 8 - Pointers Part 1", "d": "completed", "url": "https://drive.google.com/file/d/11WehTpqBeBQo-z0CPjXPdT-k6YVoCE-e/view", "video": true },
+            { "n": "Lecture 9 - Pointers Part 2", "d": "completed", "url": "https://drive.google.com/file/d/1-5hR2OikQA9znDK2EMdoGZIdDHdNQXB9/view", "video": true },
+            { "n": "Lecture 10 - Recursion", "d": "new", "url": "https://drive.google.com/file/d/1BnmiNLDwihhR0Hvl3X_oUaI31Oe_OnFQ/view", "video": true },
+            { "n": "Lecture 11 - Problem Solving II", "d": "new", "url": "https://drive.google.com/file/d/16jByOxq5D0Fdgui-mQ2hu4mni4cC07JQ/view", "video": true }
+        ],
+        "assignments": [ 
+            { "n": "Assignment 1: Bank System", "s": "completed", "url": "" },
+            { "n": "Assignment 2: Pointer Operations", "s": "under_review", "url": "" }
+        ],
+        "books": [ 
+            { "n": "C++ Structured Programming", "s": "primary", "url": "" },
+            { "n": "Algorithms in C++", "s": "additional", "url": "" }
+        ]
+    },
+    "physics2": {
+        "title": "Physics 2",
+        "code": "PH101",
+        "image": "https://res.cloudinary.com/dbe87dsd4/image/upload/v1779033354/2_rfqayd.png",
+        "description": "Study of oscillatory motion, waves, electric and magnetic fields.",
+        "progress": 72,
+        "lectures": [
+            { "n": "1 - Oscillatory Motion", "d": "completed", "url": "https://youtube.com/playlist?list=PL5Mr222k-P9a5jgbPkq-l0spBVj6xmBnK", "video": true },
+            { "n": "2 - Damped Oscillations", "d": "completed", "url": "https://youtu.be/gXlrPTEJ_GA", "video": true },
+            { "n": "3 - Wave Motion", "d": "completed", "url": "https://youtu.be/sjUF0Rpg8Zc", "video": true },
+            { "n": "4 - Sound Waves", "d": "completed", "url": "https://youtu.be/fvl7nT7g2IY", "video": true },
+            { "n": "5 - Standing Waves", "d": "completed", "url": "https://youtu.be/jWdHr9Y4o8s", "video": true },
+            { "n": "6 - Electric Fields", "d": "new", "url": "https://youtu.be/6nQagyyePEk", "video": true },
+            { "n": "7 - Magnetic Fields", "d": "new", "url": "https://youtu.be/39JLTss-OlA", "video": true }
+        ],
+        "assignments": [ 
+            { "n": "Sheet 1: Wave Properties", "s": "completed", "url": "" },
+            { "n": "Lab Report: Pendulum", "s": "required", "url": "" }
+        ],
+        "books": [ 
+            { "n": "University Physics Vol 2", "s": "book", "url": "" },
+            { "n": "Physics Formula Sheet", "s": "summary", "url": "" }
+        ]
+    },
+    "calculus2": {
+        "title": "Calculus 2",
+        "code": "MA102",
+        "image": "https://res.cloudinary.com/dbe87dsd4/image/upload/v1779033354/1_bqbuwg.png",
+        "description": "Principles of integration, infinite series, and advanced mathematical applications.",
+        "progress": 68,
+        "lectures": [
+            { "n": "Lecture 1 | Riemann Sum", "d": "completed", "url": "https://www.youtube.com/watch?v=UGrHMzKKflU", "video": true },
+            { "n": "Lecture 2 | Fundamentals of Calculus", "d": "completed", "url": "https://www.youtube.com/watch?v=-1GCTr5Tg2I", "video": true },
+            { "n": "Lecture 3 | Logarithmic functions", "d": "completed", "url": "https://www.youtube.com/watch?v=gasoJgruwyc", "video": true },
+            { "n": "Lecture 4 | Integration techniques", "d": "completed", "url": "https://www.youtube.com/watch?v=xpGkl5o5ttI", "video": true },
+            { "n": "Lecture 5 | Trigonometric Integrals", "d": "completed", "url": "https://www.youtube.com/watch?v=EQBuJUTeZ9Q", "video": true },
+            { "n": "Lecture 6 | Partial fractions", "d": "completed", "url": "https://www.youtube.com/watch?v=J1NTC1kQm9Q", "video": true },
+            { "n": "Lecture 7 | Improper Integration", "d": "completed", "url": "https://www.youtube.com/watch?v=oeM4gGKgJvI", "video": true },
+            { "n": "Lecture 8 | Inverse functions", "d": "new", "url": "https://www.youtube.com/watch?v=FrrXWAHVc6A", "video": true },
+            { "n": "Lecture 9 | Hyperbolic functions", "d": "new", "url": "https://www.youtube.com/watch?v=ZFdWhKeonbI", "video": true },
+            { "n": "Lecture 10 | Area between curves", "d": "new", "url": "https://www.youtube.com/watch?v=CaUN2ETQw8Y", "video": true },
+            { "n": "Lecture 11 | Volume", "d": "new", "url": "https://www.youtube.com/watch?v=2ertfjJcu4Y", "video": true }
+        ],
+        "assignments": [ 
+            { "n": "Assignment 1: Integration", "s": "completed", "url": "https://drive.google.com/file/d/1KhKuYJTca9_r3IBhj_nNPfAn0G4gRP2R/view?usp=sharing" },
+            { "n": "Quiz 1 Prep", "s": "required", "url": "" }
+        ],
+        "books": [ 
+            { "n": "Thomas Calculus", "s": "book", "url": "" },
+            { "n": "Solved Integration Problems", "s": "summary", "url": "" }
+        ]
+    },
+    "electronics": {
+        "title": "Electronics",
+        "code": "CS101",
+        "image": "https://res.cloudinary.com/dbe87dsd4/image/upload/v1779033354/3_bcnrlt.png",
+        "description": "Basics of logic circuits, Boolean algebra, and digital system design.",
+        "progress": 90,
+        "lectures": [
+            { "n": "1 - Binary Systems", "d": "completed", "url": "https://youtu.be/wf44joncyZA", "video": true },
+            { "n": "2 - Boolean Algebra", "d": "completed", "url": "https://youtu.be/TRlV-IrWbTA", "video": true },
+            { "n": "3 - Gate Level Minimization", "d": "completed", "url": "https://youtu.be/AMJ7wJhDjls", "video": true },
+            { "n": "4 - Combinational Logic", "d": "completed", "url": "https://youtu.be/bXdkGdaogXE", "video": true },
+            { "n": "5 - Synchronous Sequential Logic", "d": "completed", "url": "https://youtu.be/IyLMWmvsfjA", "video": true }
+        ],
+        "assignments": [ 
+            { "n": "Logic Gate Design", "s": "completed", "url": "" },
+            { "n": "Breadboard Lab", "s": "completed", "url": "" }
+        ],
+        "books": [ 
+            { "n": "Digital Logic and Design", "s": "book", "url": "" }
+        ]
+    },
+    "ethics": {
+        "title": "Professional Ethics",
+        "code": "HU101",
+        "image": "https://res.cloudinary.com/dbe87dsd4/image/upload/v1779033355/4_rlqfjf.png",
+        "description": "Study of ethical principles and social responsibility in the field of information technology.",
+        "progress": 45,
+        "lectures": [
+            { "n": "1 - Professional Ethics", "d": "completed", "url": "https://youtu.be/PNC3nZO7E-s", "video": true },
+            { "n": "2 - Ethics in Technology", "d": "new", "url": "https://youtu.be/iLUIyYu97o0", "video": true },
+            { "n": "3 - Ethical Decision Making", "d": "new", "url": "https://youtu.be/DvDtHPMjL4E", "video": true }
+        ],
+        "assignments": [ 
+            { "n": "Essay: Privacy in IT", "s": "required", "url": "" }
+        ],
+        "books": [ 
+            { "n": "Code of Ethics Manual", "s": "book", "url": "" }
+        ]
+    },
+    "business": {
+        "title": "Business Strategy",
+        "code": "HU102",
+        "image": "https://res.cloudinary.com/dbe87dsd4/image/upload/v1779033354/5_kwbybu.png",
+        "description": "Developing presentation skills, effective communication, and teamwork.",
+        "progress": 30,
+        "lectures": [
+            { "n": "Lec 1: Intro to Management", "d": "completed", "url": "" },
+            { "n": "Lec 2: Business Planning", "d": "new", "url": "" }
+        ],
+        "assignments": [
+            { "n": "Business Plan Project", "s": "required", "url": "" }
+        ],
+        "books": [
+            { "n": "Business Fundamentals", "s": "book", "url": "" }
+        ]
+    }
+}

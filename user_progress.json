@@ -1,0 +1,153 @@
+{
+    "1779117261465": {
+        "courses": {
+            "oop": {
+                "lectures": {
+                    "Lecture 1 - 1D Arrays": {
+                        "watchedSeconds": 360,
+                        "completed": true
+                    }
+                },
+                "totalSeconds": 360
+            }
+        },
+        "dailyStats": {
+            "2026-05-18": 360
+        }
+    },
+    "1779115972767": {
+        "courses": {
+            "MA102": {
+                "lectures": {
+                    "Lecture 1 | Riemann Sum": {
+                        "watchedSeconds": 542,
+                        "completed": false
+                    }
+                },
+                "totalSeconds": 542
+            }
+        },
+        "dailyStats": {
+            "2026-05-18": 542
+        }
+    },
+    "1779205440289": {
+        "courses": {
+            "CS102": {
+                "lectures": {
+                    "Lecture 1 - 1D Arrays": {
+                        "watchedSeconds": 147,
+                        "completed": false
+                    },
+                    "Lecture 2 - Functions I": {
+                        "watchedSeconds": 10,
+                        "completed": false
+                    },
+                    "Lecture 3 - Functions II": {
+                        "watchedSeconds": 10,
+                        "completed": false
+                    }
+                },
+                "totalSeconds": 167
+            },
+            "MA102": {
+                "lectures": {
+                    "Lecture 1 | Riemann Sum": {
+                        "watchedSeconds": 276,
+                        "completed": false
+                    },
+                    "Lecture 3 | Logarithmic functions": {
+                        "watchedSeconds": 6029,
+                        "completed": false
+                    }
+                },
+                "totalSeconds": 6305
+            },
+            "calculus2": {
+                "lectures": {
+                    "Lecture 1 | Riemann Sum": {
+                        "watchedSeconds": 4645,
+                        "completed": true
+                    },
+                    "Lecture 2 | Fundamentals of Calculus": {
+                        "watchedSeconds": 53086,
+                        "completed": true
+                    },
+                    "Lecture 4 | Integration techniques": {
+                        "watchedSeconds": 7036,
+                        "completed": true
+                    },
+                    "Lecture 5 | Trigonometric Integrals": {
+                        "watchedSeconds": 7021,
+                        "completed": true
+                    },
+                    "Lecture 7 | Improper Integration": {
+                        "watchedSeconds": 1180,
+                        "completed": true
+                    },
+                    "Lecture 6 | Partial fractions": {
+                        "watchedSeconds": 18006,
+                        "completed": true
+                    },
+                    "Lecture 10 | Area between curves": {
+                        "watchedSeconds": 4581,
+                        "completed": true
+                    },
+                    "Lecture 8 | Inverse functions": {
+                        "watchedSeconds": 47185,
+                        "completed": true
+                    }
+                },
+                "totalSeconds": 142740
+            }
+        },
+        "dailyStats": {
+            "2026-05-19": 5027,
+            "2026-05-20": 1445,
+            "2026-05-21": 18224,
+            "2026-05-22": 75792,
+            "2026-05-23": 48724
+        }
+    },
+    "1779220760740": {
+        "courses": {
+            "CS102": {
+                "lectures": {
+                    "Lecture 1 - 1D Arrays": {
+                        "watchedSeconds": 68,
+                        "completed": false
+                    }
+                },
+                "totalSeconds": 68
+            },
+            "MA102": {
+                "lectures": {
+                    "Lecture 1 | Riemann Sum": {
+                        "watchedSeconds": 20,
+                        "completed": false
+                    }
+                },
+                "totalSeconds": 20
+            }
+        },
+        "dailyStats": {
+            "2026-05-19": 88
+        }
+    },
+    "1779288420528": {
+        "courses": {
+            "MA102": {
+                "lectures": {
+                    "Lecture 3 | Logarithmic functions": {
+                        "watchedSeconds": 134,
+                        "completed": false
+                    }
+                },
+                "totalSeconds": 134
+            }
+        },
+        "dailyStats": {
+            "2026-05-20": 134
+        }
+    }
+}
